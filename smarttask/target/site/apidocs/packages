@@ -1,0 +1,9 @@
+com.smarttask.controllers
+com.smarttask.enums
+com.smarttask.factories
+com.smarttask.interfaces
+com.smarttask
+com.smarttask.models
+com.smarttask.repository
+com.smarttask.services
+com.smarttask.views

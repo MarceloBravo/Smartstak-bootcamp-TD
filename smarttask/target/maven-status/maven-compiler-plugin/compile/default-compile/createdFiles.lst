@@ -1,0 +1,15 @@
+com\smarttask\interfaces\ControllerInterface.class
+com\smarttask\models\TareaNormal.class
+com\smarttask\views\TareaView.class
+com\smarttask\interfaces\ServiceInterface.class
+com\smarttask\controllers\GestorTarea.class
+com\smarttask\interfaces\TareaViewInterface.class
+com\smarttask\factories\TareaFactory.class
+com\smarttask\interfaces\RepositoryInterface.class
+com\smarttask\models\GenerarId.class
+com\smarttask\models\Tarea.class
+com\smarttask\models\TareaUrgente.class
+com\smarttask\Main.class
+com\smarttask\repository\TareasRepository.class
+com\smarttask\services\GestorTareasService.class
+com\smarttask\enums\Prioridad.class

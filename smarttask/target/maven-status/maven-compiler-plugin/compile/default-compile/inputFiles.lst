@@ -1,0 +1,15 @@
+D:\bootcamps\Java 2025\proyectos\Modulo 4 - Java\Java - clase 3\SmartTask\smarttask\src\main\java\com\smarttask\controllers\GestorTarea.java
+D:\bootcamps\Java 2025\proyectos\Modulo 4 - Java\Java - clase 3\SmartTask\smarttask\src\main\java\com\smarttask\enums\Prioridad.java
+D:\bootcamps\Java 2025\proyectos\Modulo 4 - Java\Java - clase 3\SmartTask\smarttask\src\main\java\com\smarttask\factories\TareaFactory.java
+D:\bootcamps\Java 2025\proyectos\Modulo 4 - Java\Java - clase 3\SmartTask\smarttask\src\main\java\com\smarttask\interfaces\ControllerInterface.java
+D:\bootcamps\Java 2025\proyectos\Modulo 4 - Java\Java - clase 3\SmartTask\smarttask\src\main\java\com\smarttask\interfaces\RepositoryInterface.java
+D:\bootcamps\Java 2025\proyectos\Modulo 4 - Java\Java - clase 3\SmartTask\smarttask\src\main\java\com\smarttask\interfaces\ServiceInterface.java
+D:\bootcamps\Java 2025\proyectos\Modulo 4 - Java\Java - clase 3\SmartTask\smarttask\src\main\java\com\smarttask\interfaces\TareaViewInterface.java
+D:\bootcamps\Java 2025\proyectos\Modulo 4 - Java\Java - clase 3\SmartTask\smarttask\src\main\java\com\smarttask\Main.java
+D:\bootcamps\Java 2025\proyectos\Modulo 4 - Java\Java - clase 3\SmartTask\smarttask\src\main\java\com\smarttask\models\GenerarId.java
+D:\bootcamps\Java 2025\proyectos\Modulo 4 - Java\Java - clase 3\SmartTask\smarttask\src\main\java\com\smarttask\models\Tarea.java
+D:\bootcamps\Java 2025\proyectos\Modulo 4 - Java\Java - clase 3\SmartTask\smarttask\src\main\java\com\smarttask\models\TareaNormal.java
+D:\bootcamps\Java 2025\proyectos\Modulo 4 - Java\Java - clase 3\SmartTask\smarttask\src\main\java\com\smarttask\models\TareaUrgente.java
+D:\bootcamps\Java 2025\proyectos\Modulo 4 - Java\Java - clase 3\SmartTask\smarttask\src\main\java\com\smarttask\repository\TareasRepository.java
+D:\bootcamps\Java 2025\proyectos\Modulo 4 - Java\Java - clase 3\SmartTask\smarttask\src\main\java\com\smarttask\services\GestorTareasService.java
+D:\bootcamps\Java 2025\proyectos\Modulo 4 - Java\Java - clase 3\SmartTask\smarttask\src\main\java\com\smarttask\views\TareaView.java
